@@ -736,6 +736,7 @@
                     treset()
                     rupd()
                     return spin().then(function(){
+                        sounds.endsound.play()
                         return new Promise(r=>setTimeout(r,1000))
                     })
                 })
